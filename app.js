@@ -86,7 +86,7 @@ function renderTodos() {
     const hint = document.createElement('p');
     hint.style.color = 'var(--muted)';
     hint.style.fontSize = '14px';
-    hint.textContent = 'No tasks yet — add your first one above!';
+    hint.textContent = 'No tasks yet, add your first one above!';
     todoList.appendChild(hint);
     return;
   }
@@ -223,3 +223,4 @@ document.addEventListener('keydown', (e) => {
     todoInput.select();
   }
 });
+
