@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Student Productivity Toolkit</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <header class="navbar" role="banner">
+    <div class="container flex header-inner">
+      <h1 class="logo"><a href="index.html">StudyZen</a></h1>
+      <nav role="navigation" aria-label="Main Navigation" class="nav">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html"aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1>Contact</h1>
+      <p>
+        Have feedback or feature ideas? Send a message using the form below.
+      </p>
+
+      <form action="https://formspree.io/f/your-form-id" method="POST">
+        <label>
+          Your Name
+          <input type="text" name="name" required />
+        </label>
+
+        <label>
+          Your Email
+          <input type="email" name="email" required />
+        </label>
+
+        <label>
+          Message
+          <textarea name="message" rows="5" required></textarea>
+        </label>
+
+        <button type="submit">Send</button>
+      </form>
+
+      
+    </section>
+  </main>
+
+ <footer class="site-footer">
+    <div class="container">
+      <p>Made by Priyali • StudyZen</p>
+    </div>
+  </footer>
+</body>
+</html>

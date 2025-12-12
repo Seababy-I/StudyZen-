@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>StudyZen | Study Planner & Focus Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <header class="navbar" role="banner">
+    <div class="container flex header-inner">
+      <h1 class="logo"><a href="index.html">StudyZen</a></h1>
+      <nav role="navigation" aria-label="Main Navigation" class="nav">
+        <ul class="nav-list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Your Daily Study Companion</h1>
+      <p>Organize tasks, plan focused sessions, and stay motivated with a simple Pomodoro and planner</p>
+    </section>
+
+    <section class="grid">
+
+      <div class="card">
+        <h2>To-Do List</h2>
+        <form id="todo-form">
+          <input id="todo-input" placeholder="Add a task (press Enter)" autocomplete="off">
+        </form>
+        <ul id="todo-list" class="todo-list"></ul>
+        <div class="todo-actions">
+          <button id="clear-completed">Clear Completed</button>
+          <button id="clear-all">Clear All</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Pomodoro Timer</h2>
+        <div class="timer-display">
+          <span id="minutes">25</span>:<span id="seconds">00</span>
+        </div>
+        <div class="timer-controls">
+          <button id="start-pom">Start</button>
+          <button id="pause-pom">Pause</button>
+          <button id="reset-pom">Reset</button>
+        </div>
+        <small>Default: 25 minutes focus</small>
+      </div>
+
+      <div class="card">
+        <h2>Motivational Quote</h2>
+        <blockquote id="quote">Click the button to get a motivational quote.</blockquote>
+        <button id="new-quote">New Quote</button>
+      </div>
+    </section>
+
+    <section class="card small-card">
+      <h2>Quick Tips</h2>
+      <ul>
+        <li>Break work into 25-minute sprints (Pomodoro).</li>
+        <li>Keep daily tasks <strong>3–5</strong>,focus on what matters.</li>
+        <li>Review your completed tasks every evening.</li>
+      </ul>
+    </section>
+  </main>
+
+ <footer class="site-footer">
+    <div class="container">
+      <p>Made by Priyali • StudyZen</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
